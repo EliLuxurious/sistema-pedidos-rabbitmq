@@ -1,0 +1,7 @@
+{
+  "name": "matias-yogur",
+  "main": "proveedor.js",
+  "dependencies": {
+    "amqplib": "^0.10.3"
+  }
+}

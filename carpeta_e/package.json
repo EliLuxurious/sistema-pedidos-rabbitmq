@@ -1,0 +1,7 @@
+{
+  "name": "elia-yogur",
+  "main": "consumidor.js",
+  "dependencies": {
+    "amqplib": "^0.10.3"
+  }
+}
